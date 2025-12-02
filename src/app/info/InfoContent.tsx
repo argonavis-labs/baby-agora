@@ -19,7 +19,7 @@ export default function InfoContent() {
   return (
     <div className="space-y-6">
       {/* Roadmap Section Title */}
-      <h2 className="text-xl font-bold text-primary">
+        <h2 className="text-xl font-black text-primary">
         Syndicate Network Collective Roadmap
       </h2>
 

@@ -9,7 +9,7 @@ export default function DelegatesPage() {
       
       {/* Section Header */}
       <div className="flex items-center justify-between mb-4 flex-wrap gap-3">
-        <h2 className="text-xl font-bold text-primary">Delegates</h2>
+        <h2 className="text-xl font-black text-primary">Delegates</h2>
         <div className="flex items-center gap-2">
           {/* Search */}
           <div className="relative">

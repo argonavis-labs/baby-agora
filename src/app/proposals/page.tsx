@@ -9,7 +9,7 @@ export default function ProposalsPage() {
       
       {/* Section Header */}
       <div className="flex items-center justify-between mb-4">
-        <h2 className="text-xl font-bold text-primary">All Proposals</h2>
+        <h2 className="text-xl font-black text-primary">All Proposals</h2>
         <button className="flex items-center gap-2 px-3 py-1.5 rounded-lg border border-line bg-neutral text-sm font-medium text-primary hover:bg-wash">
           Relevant
           <svg width="12" height="12" viewBox="0 0 12 12" fill="none">

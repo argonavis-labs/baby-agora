@@ -14,7 +14,7 @@
   --color-brand-secondary: rgb(var(--brand-secondary));
   
   /* Font configuration */
-  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
   --font-mono: "IBM Plex Mono", monospace;
 }
 

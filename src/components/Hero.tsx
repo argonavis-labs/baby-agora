@@ -13,7 +13,7 @@ export default function Hero({ page }: HeroProps) {
     <section className="py-6 sm:py-8">
       <div className="flex items-start justify-between gap-8">
         <div className="max-w-xl">
-          <h1 className="text-2xl sm:text-3xl font-bold text-primary mb-2 leading-tight">
+          <h1 className="text-2xl sm:text-3xl font-black text-primary mb-2 leading-tight">
             {pageConfig.title}
           </h1>
           <p className="text-secondary text-sm sm:text-base leading-relaxed">

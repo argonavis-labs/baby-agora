@@ -20,7 +20,7 @@ export default function InfoHero() {
       <div className="flex flex-col lg:flex-row lg:items-start gap-8">
         {/* Left: Title and Description */}
         <div className="flex-1">
-          <h1 className="text-3xl sm:text-4xl font-bold text-primary mb-3 leading-tight max-w-md">
+          <h1 className="text-3xl sm:text-4xl font-black text-primary mb-3 leading-tight max-w-md">
             Welcome to Syndicate Network Collective
           </h1>
           <p className="text-secondary text-sm sm:text-base leading-relaxed max-w-lg mb-4">

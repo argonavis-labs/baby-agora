@@ -17,9 +17,9 @@ export default function Header() {
   const tenant = getTenant();
 
   return (
-    <header className="bg-neutral border-b border-line">
-      <div className="mx-auto max-w-[1280px] px-4 sm:px-8">
-        <div className="flex h-16 items-center justify-between">
+    <header className="mx-auto max-w-[1280px] w-full px-4 sm:px-8 mt-4">
+      <div className="border-line border rounded-full">
+        <div className="flex h-16 items-center justify-between px-2 sm:px-4">
           {/* Logo */}
           <Link href="/" className="flex items-center">
             <Image
@@ -32,7 +32,7 @@ export default function Header() {
           </Link>
 
           {/* Navigation */}
-          <nav className="flex items-center gap-1 bg-wash rounded-full p-1">
+          <nav className="flex items-center bg-neutral gap-1 rounded-full p-1 border border-line ">
             {navItems.map((item) => {
               const isActive = pathname.startsWith(item.href);
               return (
@@ -41,7 +41,7 @@ export default function Header() {
                   href={item.href}
                   className={`px-4 py-1.5 rounded-full text-sm font-medium transition-colors ${
                     isActive
-                      ? "bg-neutral text-primary shadow-sm"
+                      ? "bg-wash text-primary"
                       : "text-secondary hover:text-primary"
                   }`}
                 >
