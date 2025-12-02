@@ -1,0 +1,89 @@
+{
+  "id": "syndicate",
+  "name": "Syndicate",
+  "title": "Syndicate Agora",
+  "organization": {
+    "title": "Syndicate Network Collective"
+  },
+  "assets": {
+    "logo": "/assets/tenant/syndicate_logo.svg",
+    "hero": "/assets/tenant/syndicate_hero.svg",
+    "success": "/assets/tenant/syndicate_success.svg",
+    "pending": "/assets/tenant/syndicate_pending.svg",
+    "delegate": "/assets/icons/delegateAvatar.svg",
+    "infoCards": [
+      "/assets/tenant/syndicate_info_1.svg",
+      "/assets/tenant/syndicate_info_2.svg",
+      "/assets/tenant/syndicate_info_3.svg"
+    ]
+  },
+  "tokens": [
+    {
+      "address": "0x1bAB804803159aD84b8854581AA53AC72455614E",
+      "symbol": "SYND",
+      "decimals": 18,
+      "name": "Syndicate (ETH)",
+      "chainId": 1
+    },
+    {
+      "address": "0x11dC28D01984079b7efE7763b533e6ed9E3722B9",
+      "symbol": "SYND",
+      "decimals": 18,
+      "name": "Syndicate (Base)",
+      "chainId": 8453
+    }
+  ],
+  "customization": {
+    "primary": "0 0 0",
+    "secondary": "64 64 64",
+    "tertiary": "115 115 115",
+    "neutral": "255 255 255",
+    "wash": "236 237 229",
+    "line": "200 200 200",
+    "positive": "97 209 97",
+    "negative": "226 54 54",
+    "brandPrimary": "0 0 0",
+    "brandSecondary": "236 237 229"
+  },
+  "links": [
+    {
+      "name": "twitter",
+      "title": "Twitter",
+      "url": "https://x.com/SyndicateProtocol"
+    },
+    {
+      "name": "farcaster",
+      "title": "Farcaster",
+      "url": "https://farcaster.xyz/syndicate"
+    }
+  ],
+  "pages": {
+    "home": {
+      "title": "Agora is the home of Syndicate governance",
+      "description": "Syndicate governance is a collective of companies, communities, and token holders working together to steward the future of the Syndicate Network"
+    },
+    "delegates": {
+      "title": "Agora is the home of Syndicate delegates",
+      "description": "Syndicate governance is a collective of companies, communities, and token holders working together to steward the future of the Syndicate Network"
+    },
+    "proposals": {
+      "title": "Syndicate Network Collective is the home of SYND delegates",
+      "description": "SNC is established as an organizational framework for community engagement, collective decision-making, and innovation."
+    },
+    "forums": {
+      "title": "Syndicate Community Discussions",
+      "description": "Join the conversation and discuss governance proposals, ideas, and updates with the Syndicate community."
+    },
+    "info": {
+      "title": "Welcome to Syndicate Network Collective",
+      "description": "The Syndicate Network Collective, a Wyoming DUNA. Member Dashboard for DUNA documents, onchain proposals, voting and governance."
+    }
+  },
+  "toggles": {
+    "delegates": true,
+    "proposals": true,
+    "forums": true,
+    "info": true
+  }
+}
+

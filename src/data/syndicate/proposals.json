@@ -1,0 +1,54 @@
+[
+  {
+    "id": "prop-001",
+    "title": "SNC Governance Framework Ratification",
+    "status": "passed",
+    "proposer": "0x1234567890abcdef1234567890abcdef12345678",
+    "createdAt": "2025-11-01T10:00:00Z",
+    "votesFor": 2500000,
+    "votesAgainst": 150000,
+    "description": "This proposal ratifies the Syndicate Network Collective governance framework, establishing the rules and procedures for community decision-making and DUNA administration."
+  },
+  {
+    "id": "prop-002",
+    "title": "Treasury Allocation for Q1 2026 Grants Program",
+    "status": "active",
+    "proposer": "0xabcdef1234567890abcdef1234567890abcdef12",
+    "createdAt": "2025-11-15T14:30:00Z",
+    "votesFor": 1800000,
+    "votesAgainst": 320000,
+    "description": "Allocate 500,000 SYND from the treasury to fund the Q1 2026 ecosystem grants program, supporting developers and community initiatives building on the Syndicate Network."
+  },
+  {
+    "id": "prop-003",
+    "title": "Protocol Parameter Update: Voting Period Extension",
+    "status": "pending",
+    "proposer": "0x9876543210fedcba9876543210fedcba98765432",
+    "createdAt": "2025-11-20T09:00:00Z",
+    "votesFor": 0,
+    "votesAgainst": 0,
+    "description": "Extend the standard voting period from 5 days to 7 days for governance proposals to allow for greater community participation and deliberation."
+  },
+  {
+    "id": "prop-004",
+    "title": "Community Delegate Incentive Program",
+    "status": "active",
+    "proposer": "0xfedcba9876543210fedcba9876543210fedcba98",
+    "createdAt": "2025-11-18T16:00:00Z",
+    "votesFor": 950000,
+    "votesAgainst": 125000,
+    "description": "Establish a monthly incentive program for active delegates who participate in governance votes and provide thoughtful feedback on proposals."
+  },
+  {
+    "id": "prop-005",
+    "title": "Integration with Cross-Chain Messaging Protocol",
+    "status": "failed",
+    "proposer": "0x5555555555555555555555555555555555555555",
+    "createdAt": "2025-10-25T11:00:00Z",
+    "votesFor": 450000,
+    "votesAgainst": 1200000,
+    "description": "Integrate the Syndicate Network with a third-party cross-chain messaging protocol to enable governance participation from holders on other chains."
+  }
+]
+
+

@@ -1,0 +1,41 @@
+{
+  "about": "The Syndicate Network Collective (SNC) is a Wyoming DUNA (Decentralized Unincorporated Nonprofit Association) established as an organizational framework for community engagement, collective decision-making, and innovation.\n\nThe SNC pursues the common, nonprofit purpose of providing a foundation for community-aligned platforms to reshape how participation and contribution is valued on the internet.\n\nAs a taxpaying U.S. entity, it is essential that members are aware of the financial inflows and outflows (and related tax consequences) of the DUNA Treasury in a clear and concise manner.",
+  "sections": [
+    {
+      "id": "voting-process",
+      "title": "Voting Process",
+      "content": "In order for a Governance Proposal to be enacted, it must:\n\n1. First be submitted as a Temp-Check, which is a five-day period during which Members can utilize their SYND token to indicate support for a proposal.\n\n2. In order for a proposal to transition from a Temp-Check to a vote of the membership, the Temp-Check must attain the support of 5% of the SYND tokens in circulation.\n\n3. Upon a successful Temp-Check, the Governance Proposal period is open for seven days, during which time Members can vote.\n\n4. A proposal passes if the majority of votes affirm the proposal and 10% of the SYND tokens in circulation participate in the vote."
+    },
+    {
+      "id": "voting-power",
+      "title": "How Voting Power Works",
+      "content": "The SYND token uses OpenZeppelin's ERC20Votes. Your tokens don't count as votes until you choose where your voting power should live:\n\n• Self-delegate to vote directly from your own wallet.\n• Delegate to someone you trust so they can vote on your behalf.\n\nEither way, you keep full ownership of your tokens. Delegation does not let anyone move your tokens or claim them; it only points your voting power. You can change or revoke delegation at any time by making a new delegation.\n\nThis model keeps everyday transfers cheaper and lets governance use reliable onchain snapshots of voting power at specific blocks."
+    },
+    {
+      "id": "delegating",
+      "title": "Delegating to Yourself and Others",
+      "content": "To participate in governance, you must first delegate your voting power. You have two options:\n\n1. Self-Delegation: Delegate to yourself to vote directly on proposals. This is ideal if you want to actively participate in every governance decision.\n\n2. Delegate to Another: Choose a trusted delegate who will vote on your behalf. Browse the Delegates page to find delegates whose values align with yours.\n\nTo delegate, connect your wallet and visit the Delegates page. You can change your delegation at any time - it takes effect immediately for future votes."
+    }
+  ],
+  "links": [
+    {
+      "title": "Syndicate Network Docs",
+      "url": "https://docs.syndicate.io/",
+      "description": "Official documentation for the Syndicate Network protocol and ecosystem.",
+      "image": "/assets/tenant/syndicate_info_1.svg"
+    },
+    {
+      "title": "Grants Program",
+      "url": "https://www.syndicatecollective.org/grants",
+      "description": "Apply for funding to build on the Syndicate Network ecosystem.",
+      "image": "/assets/tenant/syndicate_info_2.svg"
+    },
+    {
+      "title": "Governance Forum",
+      "url": "https://www.syndicatecollective.org/",
+      "description": "Join the discussion and participate in governance decisions.",
+      "image": "/assets/tenant/syndicate_info_3.svg"
+    }
+  ]
+}
+

@@ -1,0 +1,85 @@
+[
+  {
+    "id": "delegate-001",
+    "address": "0x1234567890abcdef1234567890abcdef12345678",
+    "ensName": "syndicate-core.eth",
+    "votingPower": 5200000,
+    "delegators": 342,
+    "proposalsVoted": 12,
+    "bio": "Core contributor to the Syndicate Network. Focused on building sustainable governance infrastructure for web3 communities."
+  },
+  {
+    "id": "delegate-002",
+    "address": "0xabcdef1234567890abcdef1234567890abcdef12",
+    "ensName": "governance.synd",
+    "votingPower": 3150000,
+    "delegators": 198,
+    "proposalsVoted": 11,
+    "bio": "Governance researcher and active participant in multiple DAOs. Advocating for transparent and efficient decision-making processes."
+  },
+  {
+    "id": "delegate-003",
+    "address": "0x9876543210fedcba9876543210fedcba98765432",
+    "ensName": null,
+    "votingPower": 2800000,
+    "delegators": 156,
+    "proposalsVoted": 10,
+    "bio": "Long-term SYND holder committed to the network's decentralization. Voting in the interest of sustainable ecosystem growth."
+  },
+  {
+    "id": "delegate-004",
+    "address": "0xfedcba9876543210fedcba9876543210fedcba98",
+    "ensName": "builder.eth",
+    "votingPower": 1950000,
+    "delegators": 89,
+    "proposalsVoted": 9,
+    "bio": "Building developer tools on Syndicate. Passionate about improving the developer experience and growing the ecosystem."
+  },
+  {
+    "id": "delegate-005",
+    "address": "0x5555555555555555555555555555555555555555",
+    "ensName": "community.synd",
+    "votingPower": 1420000,
+    "delegators": 234,
+    "proposalsVoted": 8,
+    "bio": "Community advocate and educator. Running workshops and creating content to help new members participate in governance."
+  },
+  {
+    "id": "delegate-006",
+    "address": "0x6666666666666666666666666666666666666666",
+    "ensName": "treasury.snc",
+    "votingPower": 980000,
+    "delegators": 45,
+    "proposalsVoted": 12,
+    "bio": "Treasury management specialist. Focused on sustainable fund allocation and transparent financial reporting."
+  },
+  {
+    "id": "delegate-007",
+    "address": "0x7777777777777777777777777777777777777777",
+    "ensName": null,
+    "votingPower": 750000,
+    "delegators": 67,
+    "proposalsVoted": 7,
+    "bio": "Security researcher focused on smart contract safety and protocol security. Reviewing proposals for potential risks."
+  },
+  {
+    "id": "delegate-008",
+    "address": "0x8888888888888888888888888888888888888888",
+    "ensName": "legal.synd",
+    "votingPower": 520000,
+    "delegators": 28,
+    "proposalsVoted": 11,
+    "bio": "Legal advisor specializing in DUNA compliance and regulatory matters. Ensuring governance actions align with legal requirements."
+  },
+  {
+    "id": "delegate-009",
+    "address": "0x9999999999999999999999999999999999999999",
+    "ensName": "grants.eth",
+    "votingPower": 380000,
+    "delegators": 112,
+    "proposalsVoted": 6,
+    "bio": "Grants program coordinator. Evaluating and supporting projects that contribute to the Syndicate ecosystem."
+  }
+]
+
+

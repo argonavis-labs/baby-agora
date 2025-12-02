@@ -1,0 +1,64 @@
+[
+  {
+    "id": "topic-001",
+    "title": "Welcome to the Syndicate Network Collective Forum",
+    "category": "Announcements",
+    "author": "SNC Team",
+    "createdAt": "2025-11-01T08:00:00Z",
+    "replyCount": 24,
+    "lastActivity": "2025-11-28T15:30:00Z",
+    "excerpt": "Welcome to the official discussion forum for the Syndicate Network Collective. This is the place to discuss governance proposals, share ideas, and connect with other community members."
+  },
+  {
+    "id": "topic-002",
+    "title": "Discussion: Q1 2026 Grants Program Priorities",
+    "category": "Governance",
+    "author": "grants.eth",
+    "createdAt": "2025-11-10T12:00:00Z",
+    "replyCount": 45,
+    "lastActivity": "2025-11-27T22:15:00Z",
+    "excerpt": "As we prepare the Q1 2026 grants program, we want to hear from the community about what areas we should prioritize. Share your thoughts on developer tooling, community initiatives, and ecosystem growth."
+  },
+  {
+    "id": "topic-003",
+    "title": "Temp-Check: Extended Voting Period Proposal",
+    "category": "Temp-Check",
+    "author": "governance.synd",
+    "createdAt": "2025-11-15T09:00:00Z",
+    "replyCount": 67,
+    "lastActivity": "2025-11-28T10:00:00Z",
+    "excerpt": "Before submitting a formal proposal, we want to gauge community sentiment on extending the voting period from 5 to 7 days. Please share your thoughts and concerns."
+  },
+  {
+    "id": "topic-004",
+    "title": "DUNA Administration: Monthly Update November 2025",
+    "category": "DUNA",
+    "author": "admin.snc",
+    "createdAt": "2025-11-25T14:00:00Z",
+    "replyCount": 12,
+    "lastActivity": "2025-11-28T09:45:00Z",
+    "excerpt": "Monthly update on DUNA administration activities including treasury reports, compliance updates, and upcoming governance milestones."
+  },
+  {
+    "id": "topic-005",
+    "title": "Technical Discussion: Improving Delegation UX",
+    "category": "Technical",
+    "author": "dev.synd",
+    "createdAt": "2025-11-20T10:30:00Z",
+    "replyCount": 31,
+    "lastActivity": "2025-11-27T18:20:00Z",
+    "excerpt": "Let's discuss improvements to the delegation experience. Many new users find the current process confusing. What can we do to make it more intuitive?"
+  },
+  {
+    "id": "topic-006",
+    "title": "Community Call: December 2025 Schedule",
+    "category": "Community",
+    "author": "community.synd",
+    "createdAt": "2025-11-22T16:00:00Z",
+    "replyCount": 8,
+    "lastActivity": "2025-11-26T14:00:00Z",
+    "excerpt": "Join us for our weekly community calls in December. Topics will include year-end review, 2026 roadmap preview, and open Q&A with the core team."
+  }
+]
+
+
